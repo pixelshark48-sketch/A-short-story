@@ -1,0 +1,125 @@
+print('You are on a beach, what woukd you like to entertain yourselves with')
+a=input('Sword, volleyball,ice cream, or swimming: ').lower()
+if a== 'sword':
+	print('You found a neat sword')
+	print('There are monsters nearby, go and defeat them adventurer')
+	b = input('Do you want to attack the monster shark or the monster rabbit: ')
+	if 'shark' in b:
+		print('Enter the perilious waters')
+		print('You have defeated the shark but are wounded')
+		c=input('hospital, yes or no: ') 
+		if c=='no':
+			print('You go to lie down on the beach')
+			print('You see a strange dot in the sky right above you ')
+			print('It was a meteor, you are dead')
+         
+		elif c=='yes':
+			print('You are healed')
+			print('what do you wanna do now?')
+			e=input('Go home or stay here: ').lower()
+			if e=='go home':
+				print('The story ends, try the other options')
+			elif e =='stay here':
+				print('What a relaxing day, you are asleep')
+				print('.........')
+				print('you are awake')
+				print('You want lunch and is eating a sandwich now')
+				f=input('A duck and an alligator wants it too, but you have only one sandwich, which one will you feed: ')
+				if f=='duck':
+					print('You go to feed the duck')
+					print('plot twist')
+					print('The duck ate you, the story ends')
+				elif f=='alligator':
+					print('You made a new friend')
+					print('The monster bunny from earlier smashes you')
+					print('You are squashed, story ends')
+	elif 'rabbit' in b:
+			print('The monster bunny is too strong')
+			print('You go on a training arc')
+			print('You come back after main character flashabacks power up ')
+			prinr('You defeated it, but you sacrifced yourselves, story ends, should have chosen ice cream for a fun time')
+elif a=='voleyball':
+	print('You play volleyball')
+	print('You chose the shortest path, others seemed fun')
+elif a=='ice cream':
+	ic=input('Form which company, amul or creambell:  ').lower()
+	if ic=='amul':
+		print('You find it tastes good')
+		place=input('Where would you like to sit, under a tree or the sand: ')
+		if 'tree' in place:
+			print('Sorry it was already occupied by a bunch of space turtles')
+			print('They punch you and you are sent flying home')
+		elif 'sand' in place:
+			print('Good choice')
+			print('Would you sleep or take a nap')
+			print('Looks like it doesnt matter, the character slept')
+			print('He goes home, should have sticked with swimming')
+	elif ic=='creambell':
+		p2 = input('under your umbrella or on your matress: ')
+		if 'mat' in p2:
+			print('The crabs pinched you, they trouble you until you go home')
+			print('Sad ending')
+		elif 'umb' in p2:
+			print('Ahhh.... it feels nice')
+			print('You are kidnapped by aliens')
+			ab=input('What do you do, you are in their spaceship, run around or stay silent: ')
+			if 'run' in ab:
+				print('The aliens zap you with their laser')
+				print('They dont want a monkey, they want a human')
+				print('They send you to your home')
+				print('Talk about an encounter')
+				print('The End....')
+			elif 'silent' in ab:
+				print('The aliens want ice cream too....')
+				print('You buy them ice cream, they give you space gummies')
+				print('You go home, the gummies are tasty')
+elif a=='swimming':
+	print('What cool water on a sunny summer')
+	print('Wow, a kraken is swimming with you')
+	print('It suddenly grabs you')
+	print('Now you are in his stomach')
+	print('You see an octopus, two humans and one dolphin playing cards')
+	play=input('Do you wanna join them, yes or no: ')
+	if play == 'yes':
+		print('You joined them to play')
+		print('You lost')
+		print('Good news: You are not a gambler')
+		print('Bad news: You have to give away your car keys')
+		print('You make a run for it')
+		run = input('Wait for some powerup or run away from the kraken: ')
+		if 'wait' in run:
+			print('Wow')
+			print('You seriously believed that, well now you lost your keys, walk home from now on')
+			exit = input('You are on the beach and want to take a swim again? yes or no : ')
+			if exit=='yes':
+				print('Well, you should have stayed on the shore')
+				print('Cause you were the lunch of sharks')
+				print('Bye bye!')
+			elif exit=='no':
+				print('Home sweet home...')
+		elif 'run' in run:
+			print('Atleast you escaped them')
+			print('Or so u thought, run faster')
+			hide = input('Hide in a bush or the tree: ')
+			if 'bush' in hide:
+				print('Not a good hiding spot, they found u, now you are going back home without a car')
+				print('Atleast your house is near, only 75km away')
+				print('The end')
+			elif 'tree' in hide:
+				print('They went the other way, quick run away from the beach to ur house')
+				go = input('Yes or no: ')
+				if go=='no':
+					print('No......')
+					print('Wdym no, they will roast u on a barbecue')
+					print('Well that would be good, you are hungry anyways')
+					print('You go to find them and have a nice barbecue then all go home, good night!')
+				if go=='yes':
+					print('Ok')
+					print('But ur home is 75km away, you take a taxi')
+					print('You go home')
+	elif play=='no':
+		print('Good boi')
+		print('You tickle the kraken to get out')
+		print('You continue swimming, roast battle with some starfishes')
+		print('You eat a burger')
+		print('Happy ending and u go home')
